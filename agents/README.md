@@ -4,7 +4,7 @@ Tools for running projects that outgrow a chat: agent SDKs, orchestration, revie
 
 Repos and one-line descriptions come from [@everyonebpup](https://x.com/everyonebpup)'s X Article "How to Build Almost Anything with AI: 228 GitHub Repos, Skills & Prompts" (https://x.com/everyonebpup/status/2137120456121409974). Descriptions are kept as the article wrote them.
 
-17 repositories with an OSI-approved license.
+18 repositories with an OSI-approved license.
 
 ## Repos
 
@@ -24,4 +24,5 @@ Repos and one-line descriptions come from [@everyonebpup](https://x.com/everyone
 - [ollama/ollama](https://github.com/ollama/ollama) - Explore local inference if you have suitable hardware and compatible model weights. (MIT)
 - [langgenius/dify](https://github.com/langgenius/dify) - Prototype an application with a visible workflow for the review process. (Apache-2.0)
 - [langflow-ai/langflow](https://github.com/langflow-ai/langflow) - Sketch a visual chain of tools and inspect the data passed between them. (MIT)
+- [microsoft/autogen](https://github.com/microsoft/autogen) - Compare conversation-based agent orchestration with a single builder and reviewer. (MIT)
 - [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) - Explore role-based workflows when ownership and handoffs are already clear. (MIT)
